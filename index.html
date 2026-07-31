@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Story — For Vaani</title>
+  <meta name="description" content="A luxury digital love book for Vaani" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="heart-loader">
+        <svg viewBox="0 0 32 29.6" class="heart-svg">
+          <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+        </svg>
+      </div>
+      <p class="loader-text">Opening our story...</p>
+    </div>
+  </div>
+
+  <!-- Stars Canvas -->
+  <canvas id="stars-canvas"></canvas>
+
+  <!-- Mouse Glow -->
+  <div id="mouse-glow"></div>
+
+  <!-- Floating Hearts Container -->
+  <div id="floating-hearts"></div>
+
+  <!-- Home / Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-for">FOR</p>
+      <h1 class="hero-name">VAANI <span class="heart-icon">❤️</span></h1>
+      <h2 class="hero-title">THE STORY</h2>
+      <p class="hero-subtitle">
+        Every love story is beautiful.<br />
+        But ours is my favorite.
+      </p>
+      <button id="begin-btn" class="premium-btn">
+        <span class="btn-text">Begin Our Story</span>
+        <span class="btn-shine"></span>
+      </button>
+    </div>
+    <div class="scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- Book Section -->
+  <section id="book-section" class="hidden">
+    <div class="book-container">
+      <div class="book-glass">
+        <div class="chapter-meta">
+          <span id="chapter-number">Chapter 1 / 10</span>
+          <div class="progress-track">
+            <div id="progress-bar" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <h2 id="chapter-title" class="chapter-title">The First Glimpse</h2>
+
+        <div class="paragraph-wrapper">
+          <p id="chapter-text" class="chapter-text"></p>
+        </div>
+
+        <div class="book-nav">
+          <button id="prev-btn" class="nav-btn" disabled>
+            <span class="nav-arrow">←</span>
+            <span>Previous</span>
+          </button>
+          <button id="next-btn" class="nav-btn">
+            <span>Next</span>
+            <span class="nav-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reasons Section -->
+  <section id="reasons-section" class="hidden">
+    <div class="section-header">
+      <h2 class="section-title">10 Reasons I Love You</h2>
+      <div class="title-underline"></div>
+    </div>
+    <div class="reasons-grid" id="reasons-grid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- Ending Section -->
+  <section id="ending-section" class="hidden">
+    <div class="ending-content">
+      <div class="ending-hearts" id="ending-hearts"></div>
+      <h2 class="ending-title">Happy Girlfriend's Day <span>❤️</span></h2>
+      <p class="ending-message">
+        Thank you for becoming the best chapter of my life.
+      </p>
+      <p class="ending-sign">
+        Love,<br />
+        <span class="signature">Kritartha</span>
+      </p>
+      <canvas id="confetti-canvas"></canvas>
+    </div>
+  </section>
+
+  <script src="chapters.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
